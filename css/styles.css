@@ -1,0 +1,399 @@
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+    color: black;
+    margin: 0;
+  
+    text-align: center;
+    font-family: 'Merriweather', serif;
+  }
+
+
+.logo {
+  
+    margin-left: auto;
+    margin-right: auto;
+  
+  }
+  
+  nav{
+    width:100%;
+    height: 100%;
+    background-color: black;
+  }
+
+  .hero-pic-top {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    width: 100%;
+    height: 100%;
+
+  }
+
+  .hero-pic-bottom {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    width: 70%;
+    height: 70%;
+
+  }
+
+  .box1 {
+
+    color: beige;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+
+    order: 2;
+    flex: 1;
+
+
+}
+
+
+
+.box2 {
+
+    color: black;
+    background-color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    order:1;
+    flex: 1;
+
+
+    
+}
+
+.box3 {
+
+    color: black;
+    background-color: lightcyan;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 40px;
+
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    order: 3;
+    flex: 1;
+
+
+    
+}
+
+.email {
+
+  font-size: 43px;
+  color: red;
+  text-decoration: underline;
+  margin-bottom: 90px;
+
+}
+
+.email:hover {
+  color: darkolivegreen;
+}
+
+
+
+.bottom-container {
+
+  color: black;
+  background-color: lightcyan;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 40px;
+
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 40px;
+
+  margin-top: 50px;
+
+  order: 3;
+  flex: 1;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* for larger desktop view below */
+
+@media screen and (min-width:1024px) {
+
+  .hero-pic-top {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    width: 50%;
+    height: 50%;
+
+  }
+
+  h1 {
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    size: 75px;
+    text-decoration: underline;
+  
+  }
+
+  .hero-pic-bottom {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    width: 30%;
+    height: 30%;
+
+  }
+
+  .email {
+
+    font-size: 43px;
+    color: red;
+    text-decoration: underline;
+    margin-bottom: 90px;
+  
+  }
+  
+  .email:hover {
+    color: darkolivegreen;
+  }
+
+  h1 {
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    size: 55px;
+    text-decoration: underline;
+  
+  }
+  
+  
+.TitleRed {
+
+  color: Black;
+  padding-bottom: 20px;
+
+
+}
+
+ 
+
+}
+
+
+/* for laptops, larger tablets in landscape and small desktops view below */
+
+
+@media screen and (min-width:769px) and (max-width: 1279px) {
+
+
+  h1 {
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    size: 75px;
+    text-decoration: underline;
+  
+  }
+
+  .TitleRed {
+
+    color: black;
+    padding-bottom: 20px;
+    font-size: 50px;
+  
+  
+  }
+
+}
+
+
+/* for tablets and larger smartphones view below */
+
+
+@media screen and (min-width:481px) and (max-width: 768px) {
+
+  .body-text-blackbox {
+
+    font-size: 35px;
+    line-height: 38px;
+    text-align: left;
+  }
+
+  h1 {
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    size: 75px;
+    text-decoration: underline;
+  
+  }
+
+  .body-text{
+
+    font-size: 35px;
+    line-height: 38px;
+    text-align: left;
+  }
+
+  .copyright {
+
+    font-size: 35px;
+    line-height: 38px;
+    color: black;
+
+  }
+
+  .email {
+
+    font-size: 53px;
+    color: red;
+    text-decoration: underline;
+    margin-bottom: 90px;
+  
+  }
+  
+  .email:hover {
+    color: darkolivegreen;
+  }
+
+  .TitleRed {
+
+    color: black;
+    padding-bottom: 20px;
+    font-size: 50px;
+  
+  
+  }
+
+  h1 {
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    size: 75px;
+    text-decoration: underline;
+  
+  }
+  
+
+
+
+  
+  }
+  
+
+
+
+
+
+
+/* for smaller smartphones view below */
+
+
+@media screen and (min-width:0px) and (max-width: 480px) {
+
+  .body-text-blackbox {
+
+    font-size: 35px;
+    line-height: 38px;
+    text-align: left;
+    color: yellow;
+  }
+
+  .body-text{
+
+    font-size: 35px;
+    line-height: 38px;
+    text-align: left;
+    color: black;
+
+  }
+
+  .copyright {
+
+    font-size: 35px;
+    line-height: 38px;
+    color: black;
+
+  }
+
+  .email {
+
+    font-size: 43px;
+    color: blue;
+    text-decoration: underline;
+    margin-bottom: 90px;
+  
+  }
+  
+  .email:hover {
+    color: darkolivegreen;
+  }
+
+  .TitleRed {
+
+    color: black;
+    padding-bottom: 20px;
+    font-size: 50px;
+  
+  
+  }
+
+  h1 {
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    size: 75px;
+    text-decoration: underline;
+  
+  }
+  
+
+
+
+}
